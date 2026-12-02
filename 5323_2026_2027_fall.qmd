@@ -24,9 +24,9 @@ editor:
 
 **Pritam's Office Hours:** by appointment (virtual)
 
-**Brian's Office Hours:** by appointment (virtual)
+**Brian's Office Hours:** Monday 830p-930p [https://umn.zoom.us/j/8474211840](https://umn.zoom.us/j/8474211840)
     
-**Zoom:** [https://us02web.zoom.us/j/82173934811?pwd=VWvlhwcjMIK0qBnaYhScn2v8NtVgDW.1](https://us02web.zoom.us/j/82173934811?pwd=VWvlhwcjMIK0qBnaYhScn2v8NtVgDW.1)
+**Course Zoom:** [https://us02web.zoom.us/j/82173934811?pwd=VWvlhwcjMIK0qBnaYhScn2v8NtVgDW.1](https://us02web.zoom.us/j/82173934811?pwd=VWvlhwcjMIK0qBnaYhScn2v8NtVgDW.1)
 
 ***
  
@@ -140,7 +140,7 @@ This is a tentative schedule and may change at any time without notice.  An up-t
     - Hull chp 19
     - Hilpsch pp 356-358
     - P4DSF: *Black-Scholes-Merton Option Replication*
-    - homework: option_pnl
+    - homework: option_pnl, portfolio_greeks
 
 1. Asset Allocation
     - P4DSF: *Asset Allocation*
